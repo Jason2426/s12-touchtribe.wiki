@@ -12,10 +12,16 @@ Deze opdracht is done als:
 Meer : 
 
 - [ ] Bouw alles aan de hand van Progressive Enhancement 
-- [ ] De website is op meerdere manier getest 
+- [ ] De website is op meerdere manieren getest (Pagespeed, Lighthouse en W3C)
+- [ ] Optioneel : View transitions toevoegen en mee expirimenteren. 
+- [ ] De webshop is levendig door animaties enz.
 
 
-### Criteria nog in te vullen voor : 
+
+
+### Criteria Portflow nog in te vullen voor : 
+
+- [ ]  2.1.3 - Houdt in beginnende mate rekening met de belangen van de eindgebruiker bij het realiseren van een oplossing voor een opdrachtgever.
 
 
 
