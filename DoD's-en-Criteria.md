@@ -8,3 +8,15 @@ Deze opdracht is done als:
 - [ ] Je toont aan dat je in de integratiefase verschillende methoden en technieken hebt ingezet om je website live te zetten
 - [ ] Je toont aan dat je in de testfase verschillende methoden en technieken hebt ingezet om het ontwerp te testen en verbeteren
 - [ ] De code staat op Github en heeft een live url
+
+Meer : 
+
+- [ ] Bouw alles aan de hand van Progressive Enhancement 
+- [ ] De website is op meerdere manier getest 
+
+
+### Criteria nog in te vullen voor : 
+
+
+
+
