@@ -1,4 +1,4 @@
-## Criteria
+# **Criteria**
 
 Deze opdracht is done als:
 - [ ] Je hebt gewerkt volgens de verschillende fases van de development-lifecycle en je hebt je werk gedocumenteerd in de Readme en Wiki
@@ -17,9 +17,10 @@ Meer :
 - [ ] De webshop is levendig door animaties enz.
 
 
+***
 
 
-### Criteria Portflow nog in te vullen voor : 
+# **Criteria Portflow nog in te vullen voor :** 
 
 - [ ]  2.1.3 - Houdt in beginnende mate rekening met de belangen van de eindgebruiker bij het realiseren van een oplossing voor een opdrachtgever. (Mobile first, Progressive Enhancement en verschillende tests zoals pagespeed en of lighthouse)
 
