@@ -21,7 +21,21 @@ Meer :
 
 ### Criteria Portflow nog in te vullen voor : 
 
-- [ ]  2.1.3 - Houdt in beginnende mate rekening met de belangen van de eindgebruiker bij het realiseren van een oplossing voor een opdrachtgever.
+- [ ]  2.1.3 - Houdt in beginnende mate rekening met de belangen van de eindgebruiker bij het realiseren van een oplossing voor een opdrachtgever. (Mobile first, Progressive Enhancement en verschillende tests zoals pagespeed en of lighthouse)
+
+- [ ] 2.2.3 - Identificeert diversiteit binnen teams en handelt respectvol naar anderen. (Invullen teamcanvas SWOT analyse)
+
+- [ ] 2.3.1 - Luistert en vraagt door, neemt wat een ander zegt serieus. (Briefing / Debriefing)
+
+- [ ] 2.3.3 - Documenteert op professionele wijze en houdt voortgang bij. (ReadMe en Wiki voor deze sprint)
+
+- [ ] 2.4.3 - Bedenkt en implementeert complexere frontend code en gebruikt daarbij API's en databases. (Server.js code voor deze sprint en andere JS Api's)
+
+- [ ] 2.5.1 - Volgt aangeboden internationale ontwikkelingen in het vakgebied. (We Love Webs / Pre CSS day)
+
+- [ ] 2.5.3 - Kent eigen capaciteiten en beperkingen, vergelijkt dit met het vermogen van anderen en maakt dit bespreekbaar. (Zelf reflectie schrijven voor deze sprint, eventueel elke week)
+
+
 
 
 
