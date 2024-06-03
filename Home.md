@@ -4,7 +4,7 @@
 
 # [Week 3 - 🌀 ]()
 
-***
+# [DoD's en Criteria 📝]()
 
 # [Bronnen 🔗]()
 
