@@ -1,4 +1,4 @@
-# [Week 1 - 🌀 ]()
+# [Week 1 - 🌀 ](https://github.com/Jason2426/s12-touchtribe/wiki/Week-1-%E2%80%90-%F0%9F%8C%80)
 
 # [Week 2 - 🌀 ]()
 
