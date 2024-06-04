@@ -10,5 +10,7 @@ Sanne kwam op 24 mei langs om een presentatie te geven over haar loopbaan en hoe
 
 Erg interessant zeker het gedeelte over code interviews want die klinken erg spannend.
 
-### [Pre CSS day - Bramus Van Damme en Miram Suzanne]()
+***
+
+### [Pre CSS day - Brammus Van Damme en Miram Suzanne]()
 
