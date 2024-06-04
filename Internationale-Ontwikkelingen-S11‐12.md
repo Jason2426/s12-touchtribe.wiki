@@ -1,8 +1,3 @@
-# **Bronnen**
-
-***
-***
-
 # **Internationale Ontwikkelingen**
 
 ### [Fronteers - Creative Development & View transitions]()
