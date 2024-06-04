@@ -1,5 +1,3 @@
-# **Internationale Ontwikkelingen**
-
 ### [Fronteers - Creative Development & View transitions]()
 
 Op 16 Mei was er een bijeenkomst georganiseerd door Fronteers op onze locatie waar er door Cyd werd verteld over creative development en hoe je een website gemakkelijk levendiger kunt maken doormiddel van animaties. Jad Joubran kwam ook praten over de nieuwe 'view transitions' waar ik ook erg geintresseerd in was, tijdens de live code heeft hij gedemonstreerd hoe makkelijk het is om toe te passen en hoe je dit op verschillende manieren kunt toepassen. 
