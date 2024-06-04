@@ -1,4 +1,4 @@
-## [Contentful API Reference](https://www.contentful.com/developers/docs/references/?utm_source=docs-sidebar&utm_medium=webapp&utm_content=API%20Reference)
+## [Contentful API Reference](https://www.contentful.com/developers/docs/references/content-management-api/)
 
 ## [GraphQL](https://graphql.org/learn/)
 
