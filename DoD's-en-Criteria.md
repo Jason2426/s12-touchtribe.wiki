@@ -32,7 +32,7 @@ Meer :
 
 - [ ] 2.4.3 - Bedenkt en implementeert complexere frontend code en gebruikt daarbij API's en databases. (Server.js code voor deze sprint en andere JS Api's)
 
-- [ ] 2.5.1 - Volgt aangeboden internationale ontwikkelingen in het vakgebied. (We Love Webs / Pre CSS day)
+- [x] 2.5.1 - Volgt aangeboden internationale ontwikkelingen in het vakgebied. (We Love Webs / Pre CSS day)
 
 - [ ] 2.5.3 - Kent eigen capaciteiten en beperkingen, vergelijkt dit met het vermogen van anderen en maakt dit bespreekbaar. (Zelf reflectie schrijven voor deze sprint, eventueel elke week)
 
