@@ -26,7 +26,7 @@ Meer :
 
 - [ ] 2.2.3 - Identificeert diversiteit binnen teams en handelt respectvol naar anderen. (Invullen teamcanvas SWOT analyse)
 
-- [ ] 2.3.1 - Luistert en vraagt door, neemt wat een ander zegt serieus. (Briefing / Debriefing)
+- [x] 2.3.1 - Luistert en vraagt door, neemt wat een ander zegt serieus. (Briefing / Debriefing)
 
 - [ ] 2.3.3 - Documenteert op professionele wijze en houdt voortgang bij. (ReadMe en Wiki voor deze sprint)
 
