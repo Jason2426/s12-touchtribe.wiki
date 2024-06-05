@@ -30,6 +30,8 @@ De opdrachtgevers hadden al een design voor desktop gemaakt die je in onderstaan
 
 ***
 
-# [Bouwen - C1 🌀 ]()
+# [Analyseren - C2 🌀 ]()
+
+We hebben als groepje onderzocht hoe we de API data konden ophalen. Allereerst hebben we de [Rest Api Data Documentatie](https://www.contentful.com/developers/docs/references/content-delivery-api/#/introduction/authentication) van contentful samen doorgenomen en daarna een [API Key](https://www.contentful.com/developers/docs/references/authentication/#the-content-management-api) aangemaakt om bij de JSON data te kunnen komen. Na ook manieren gelezen te hebben voor het filteren zijn we bij deze link gekomen waar de items in staan : [Link met items in JSON](https://cdn.contentful.com/spaces/x2maf5pkzgmb/entries/?access_token=VcJDwIe2eizDEjIwdVdDsF7tcQZ-0_uIrcP4BiDULsg&content_type=product&select=fields)
 
 
