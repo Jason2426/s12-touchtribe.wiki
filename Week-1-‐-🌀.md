@@ -15,3 +15,16 @@ Na de briefing gehad te hebben zijn we gelijk de debriefing gaan schrijven die j
 
 # [Ontwerp - C1 🌀]()
 
+<img src=""> Idee schets
+
+<img src=""> Breakdown schets
+
+[Figma - Mobiel Design 📱](https://www.figma.com/design/EVEdJxPanVTktJhfTRIsqw/TouchTribe?node-id=1-567&t=b7cRj1lm4duC1Xd9-1)
+
+De opdrachtgevers hadden al een design voor desktop gemaakt maar nog niet voor mobiel 
+
+***
+
+# [Bouwen - C1 🌀 ]()
+
+
