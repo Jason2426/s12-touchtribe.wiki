@@ -24,7 +24,7 @@ Meer :
 
 - [ ]  2.1.3 - Houdt in beginnende mate rekening met de belangen van de eindgebruiker bij het realiseren van een oplossing voor een opdrachtgever. (Mobile first, Progressive Enhancement en verschillende tests zoals pagespeed en of lighthouse)
 
-- [ ] 2.2.3 - Identificeert diversiteit binnen teams en handelt respectvol naar anderen. (Invullen teamcanvas SWOT analyse)
+- [x] 2.2.3 - Identificeert diversiteit binnen teams en handelt respectvol naar anderen. (Invullen teamcanvas SWOT analyse)
 
 - [x] 2.3.1 - Luistert en vraagt door, neemt wat een ander zegt serieus. (Briefing / Debriefing)
 
