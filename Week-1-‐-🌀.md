@@ -15,13 +15,18 @@ Na de briefing gehad te hebben zijn we gelijk de debriefing gaan schrijven die j
 
 # [Ontwerp - C1 🌀]()
 
+De opdrachtgevers hadden al een design voor desktop gemaakt die je in onderstaande foto kunt zien maar ze hadden nog geen design voor mobiel gemaakt en daar ben ik ook mee begonnen, ik heb allereerst een UML diagram schets gemaakt en daarna een paar idee / breakdown schetsen. 
+
+<img width="500" alt="Screenshot" src="https://github.com/Jason2426/s12-touchtribe/assets/143999883/257cd407-5667-42c9-a987-5553ac5df08e">
+
+<img src=""> UML 
+
 <img src=""> Idee schets
 
 <img src=""> Breakdown schets
 
-[Figma - Mobiel Design 📱](https://www.figma.com/design/EVEdJxPanVTktJhfTRIsqw/TouchTribe?node-id=1-567&t=b7cRj1lm4duC1Xd9-1)
+[Figma - Mobiel Design - Prototype 📱](https://www.figma.com/proto/EVEdJxPanVTktJhfTRIsqw/TouchTribe?page-id=1%3A567&node-id=1-568&viewport=811%2C557%2C0.4&t=7ekarBUzCI7U3MkU-1&scaling=scale-down)
 
-De opdrachtgevers hadden al een design voor desktop gemaakt maar nog niet voor mobiel 
 
 ***
 
