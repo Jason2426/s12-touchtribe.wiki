@@ -13,4 +13,4 @@ Erg interessant zeker het gedeelte over code interviews want die klinken erg spa
 ***
 
 ### [Pre CSS day - Brammus Van Damme en Miram Suzanne]()
-
+Pre CSS day was erg leuk en leerzaam, op 5 Juni hebben Sanne en Krijn pre css day georganiseerd. Brammus heeft meer verteld over view transitions, single maar ook voor multi app applications en hoe ze nou eigenlijk werken met veel verschillende voorbeelden wat het nog duidelijker voor mij heeft gemaakt. Daarnaast heeft Miriam verteld over container queries, hoe ze werken en hoe je ze op handige wijze toe kunt passen met ook veel verschillende voorbeelden. Ik vind het erg interessant om naar gastsprekers te luisteren die zelf dingen hebben bedacht of er echt super veel verstand van hebben zoals vandaag. 
