@@ -42,5 +42,19 @@ Ook hebben we gezamenlijk een item toegevoegd in de Database om dit te testen wa
 
 # [Bouwen - C1 🌀]()
 
+Ik ben mobile first begonnen want dat was ook een van de randvoorwaarden voor de opdrachtgevers. Aan de hand van mijn breakdown schetsen en het [design](https://www.figma.com/proto/EVEdJxPanVTktJhfTRIsqw/TouchTribe?page-id=1%3A567&node-id=1-568&viewport=811%2C557%2C0.4&t=7ekarBUzCI7U3MkU-1&scaling=scale-down) wat ik uiteindelijk in Figma heb uitgewerkt ben ik eerst de HTML gaan schrijven en daarna styling gaan toevoegen. Bekijk in de onderstaande links de commits die ik heb gedaan tijdens het bouwen.  
+
+### [Commits 06-06-2024](https://github.com/Jason2426/s12-touchtribe/commits/main/?since=2024-06-06&until=2024-06-06)
+
+## [Testen - C1 🌀]()
+
+Tijdens het toevoegen van styling heb ik net zoals ik altijd doe de browser open op mijn tweede scherm en kijk/test ik gelijk of alles mooi staat zoals ik wil. Ik ben twee sprints geleden erachter gekomen dat je je lokale website ook op je telefoon kunt bekijken. Bekijk in de video hieronder een demo van de 'highlight section' op mobiel.
+
+https://github.com/Jason2426/s12-touchtribe/assets/143999883/726f8843-d226-4140-ad60-de55f49962f5
+
+
+
+
+
 
 
