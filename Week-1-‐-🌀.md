@@ -52,6 +52,9 @@ Tijdens het toevoegen van styling heb ik net zoals ik altijd doe de browser open
 
 https://github.com/Jason2426/s12-touchtribe/assets/143999883/726f8843-d226-4140-ad60-de55f49962f5
 
+Het testen van data ophalen debuggen / ...
+
+*** 
 
 
 
