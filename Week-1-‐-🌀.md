@@ -48,15 +48,22 @@ Ik ben mobile first begonnen want dat was ook een van de randvoorwaarden voor de
 
 ## [Testen - C1 🌀]()
 
+Het testen van data ophalen debuggen / ...
+
 Tijdens het toevoegen van styling heb ik net zoals ik altijd doe de browser open op mijn tweede scherm en kijk/test ik gelijk of alles mooi staat zoals ik wil. Ik ben twee sprints geleden erachter gekomen dat je je lokale website ook op je telefoon kunt bekijken d.m.v je ip adres in te vullen in de url bar en dan dubbele punt de poortnummer dus voorbeeld : 192.156.3.14:2024. Bekijk in de video hieronder een demo van de 'highlight section' op mobiel.
 
 https://github.com/Jason2426/s12-touchtribe/assets/143999883/726f8843-d226-4140-ad60-de55f49962f5
 
-Het testen van data ophalen debuggen / ...
 
 *** 
 
+## [Bouwen - C2 🌀]()
 
+Na het testen ben ik verder gegaan met het bouwen van de section on de highlighted item voor mobiel. Bekijk in de onderstaande link de commits tijdens het bouwen van deze section. (Titel van de commit is verkeerd geschreven)
+
+[Commits tijdens bouwen rest of products section](https://github.com/Jason2426/s12-touchtribe/commit/fe0d5326025dd52e0f6b3f1116d852d55ab359ab)
+
+***
 
 
 
