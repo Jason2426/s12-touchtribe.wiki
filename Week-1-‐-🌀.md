@@ -59,12 +59,13 @@ https://github.com/Jason2426/s12-touchtribe/assets/143999883/726f8843-d226-4140-
 
 ## [Bouwen - C2 🌀]()
 
-Na het testen ben ik verder gegaan met het bouwen van de section on de highlighted item voor mobiel. Bekijk in de onderstaande link de commits tijdens het bouwen van deze section. (Titel van de commit is verkeerd geschreven)
+Na het testen ben ik verder gegaan met het bouwen van de section onder de highlighted item voor mobile. Bekijk in de onderstaande link de commits tijdens het bouwen van deze section. (Titel van de commit is per ongeluk verkeerd geschreven)
 
-[Commits tijdens bouwen rest of products section](https://github.com/Jason2426/s12-touchtribe/commit/fe0d5326025dd52e0f6b3f1116d852d55ab359ab)
+[Commits tijdens bouwen rest of products section / Mobile](https://github.com/Jason2426/s12-touchtribe/commit/fe0d5326025dd52e0f6b3f1116d852d55ab359ab)
 
 ***
 
+[]
 
 
 
