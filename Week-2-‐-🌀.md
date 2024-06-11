@@ -1,6 +1,8 @@
 # [Ontwerpen C1 - 🌀]()
 
-Na de mobiele versie afgemaakt te hebben ben ik begonnen met het herontwerpen van het desktop design wat we al gekregen hadden. Hierin heb ik een aantal aanpassingen gedaan waarvan ik vond dat het er visueel beter uit zou zien en ook tegelijkertijd functioneel handiger zou zijn voor de eindgebruiker bijvoorbeeld aanpassingen in de visuele hierarchie en de 'bekijk meer producten' call to action voor betere user feedback.
+Na de mobiele versie afgemaakt te hebben ben ik begonnen met het herontwerpen van het desktop design wat we al gekregen hadden. Hierin heb ik een aantal aanpassingen gedaan waarvan ik vond dat het er visueel beter uit zou zien en ook tegelijkertijd functioneel handiger zou zijn voor de eindgebruiker bijvoorbeeld aanpassingen in de ```visuele hierarchie``` en de 'bekijk meer producten' call to action voor betere ```user feedback.```
+
+Daarnaast heb ik voor mobiel ook al verschillende ```UI states``` voor de call to actions toegevoegd, die ik gelijk heb getest in de browser.
 
 Bekijk in de onderstaande demo het redesign wat ik heb gemaakt in [Figma](https://www.figma.com/design/EVEdJxPanVTktJhfTRIsqw/TouchTribe?node-id=0-1&t=MXEMUugq1UMT2WlG-1).
 
