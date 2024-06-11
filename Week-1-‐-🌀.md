@@ -48,7 +48,7 @@ Ik ben mobile first begonnen want dat was ook een van de randvoorwaarden voor de
 
 ## [Testen - C1 🌀]()
 
-Het testen van data ophalen debuggen / ...
+Het testen van data ophalen debuggen / ... verschillende console logs.
 
 Tijdens het toevoegen van styling heb ik net zoals ik altijd doe de browser open op mijn tweede scherm en kijk/test ik gelijk of alles mooi staat zoals ik wil. Ik ben twee sprints geleden erachter gekomen dat je je lokale website ook op je telefoon kunt bekijken d.m.v je ip adres in te vullen in de url bar en dan dubbele punt de poortnummer dus voorbeeld : 192.156.3.14:2024. Bekijk in de video hieronder een demo van de 'highlight section' op mobiel.
 
