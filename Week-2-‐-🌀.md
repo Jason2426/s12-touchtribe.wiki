@@ -32,10 +32,8 @@ https://github.com/Jason2426/s12-touchtribe/assets/143999883/7ceb4cbc-b383-47b1-
 
 Wat er nog gedaan moet worden 
 
-- PageSpeed tests en verbeteringen 
 - Scroll animaties toevoegen voor foto's 
 - Database producten logische structuur geven 
 - Commerce layer db inrichten en linken aan producten voor prijzen(tokens)
-- ...
-- ... 
+- PageSpeed tests en verbeteringen 
 
