@@ -30,4 +30,11 @@ https://github.com/Jason2426/s12-touchtribe/assets/143999883/7ceb4cbc-b383-47b1-
 
 # [Analyseren C1 - 🌀]()
 
+Wat er nog gedaan moet worden 
+
+- PageSpeed tests en verbeteringen 
+- Database producten logische structuur geven 
+- Scroll animaties toevoegen voor foto's 
+- ...
+- ... 
 
