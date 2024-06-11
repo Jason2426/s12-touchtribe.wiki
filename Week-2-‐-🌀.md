@@ -1,1 +1,14 @@
-gii
+# [Ontwerpen C1 - 🌀]()
+
+Na de mobiele versie afgemaakt te hebben ben ik begonnen met het herontwerpen van het desktop design wat we al gekregen hadden. Hierin heb ik een aantal aanpassingen gedaan waarvan ik vond dat het er visueel beter uit zou zien en ook tegelijkertijd functioneel handiger zou zijn voor de eindgebruiker bijvoorbeeld aanpassingen in de visuele hierarchie en de 'bekijk meer producten' call to action voor betere user feedback.
+
+Bekijk in de onderstaande demo het redesign wat ik heb gemaakt in Figma.
+
+
+https://github.com/Jason2426/s12-touchtribe/assets/143999883/142e6753-5d98-4f8b-9868-7e4b06e01722
+
+***
+
+# 
+
+
