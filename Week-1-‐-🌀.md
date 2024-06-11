@@ -17,7 +17,7 @@ Na de briefing gehad te hebben zijn we gelijk de debriefing gaan schrijven die j
 
 De opdrachtgevers hadden al een design voor desktop gemaakt die je in onderstaande foto kunt zien maar ze hadden nog geen design voor mobiel gemaakt en daar ben ik ook mee begonnen, ik heb allereerst een UML diagram schets gemaakt en daarna een paar idee / breakdown schetsen. 
 
-[Design inventory - Schetsen]()
+[Design inventory - Schetsen 📝](https://github.com/Jason2426/s12-touchtribe/wiki/Design-inventory)
 
 
 [Figma - Mobiel Design - Prototype 📱](https://www.figma.com/proto/EVEdJxPanVTktJhfTRIsqw/TouchTribe?page-id=1%3A567&node-id=1-568&viewport=811%2C557%2C0.4&t=7ekarBUzCI7U3MkU-1&scaling=scale-down)
