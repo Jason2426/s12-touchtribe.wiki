@@ -15,7 +15,7 @@ https://github.com/Jason2426/s12-touchtribe/assets/143999883/142e6753-5d98-4f8b-
 
 # [Bouwen C1 - 🌀]()
 
-Het bouwen van de desktop versie heb ik geprobeerd te doen aan de hand van de browser inspector en ```polypane``` zodat ik gelijk kon zien en [testen 🌀]() of alles goed stond voor verschillende schermen. Bekijk in [deze link](https://github.com/Jason2426/s12-touchtribe/commits/main/?since=2024-06-11&until=2024-06-11) de commits voor het bouwen van de desktop versie. 
+Het bouwen van de desktop versie heb ik geprobeerd te doen aan de hand van de browser inspector en ```polypane``` zodat ik gelijk kon zien en [testen 🌀]() of alles goed stond voor verschillende schermen. Bekijk in [deze link](https://github.com/Jason2426/s12-touchtribe/commits/main/?since=2024-06-11&until=2024-06-11) de commits voor het bouwen van de desktop versie. Over het algemeen was het super makkelijk om de desktop versie te maken en ik heb niet veel regels aan css hoeven toe te voegen wat natuurlijk goed is voor de performance en andere dingen.
 
 - Nesting vermeden voor betere toegankelijkheid
 - Rest of products section slice toegevoegd zodat eerste product niet nog een keer word laten zien
