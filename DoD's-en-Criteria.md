@@ -7,7 +7,7 @@ Deze opdracht is done als:
 - [ ] Je toont aan dat je in de bouwfase verschillende methoden en technieken hebt ingezet om het ontwerp te realiseren
 - [ ] Je toont aan dat je in de integratiefase verschillende methoden en technieken hebt ingezet om je website live te zetten
 - [ ] Je toont aan dat je in de testfase verschillende methoden en technieken hebt ingezet om het ontwerp te testen en verbeteren
-- [ ] De code staat op Github en heeft een live url
+- [x] De code staat op Github en heeft een live url
 
 Meer : 
 
@@ -37,6 +37,13 @@ Meer :
 - [x] 2.3.1 - Luistert en vraagt door, neemt wat een ander zegt serieus. (Briefing / Debriefing)
 
 - [x] 2.5.1 - Volgt aangeboden internationale ontwikkelingen in het vakgebied. (We Love Webs / Pre CSS day)
+
+# Nog feedback op nodig : 
+
+- [ ] 2.2.3 
+
+- [ ] 2.1.2
+
 
 
 
