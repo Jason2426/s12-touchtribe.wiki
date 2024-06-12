@@ -4,4 +4,6 @@
 
 ## [Commerce layer](https://commercelayer.io/)
 
+## [Scroll progress animations in CSS](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_scroll-driven_animations)
+
 
