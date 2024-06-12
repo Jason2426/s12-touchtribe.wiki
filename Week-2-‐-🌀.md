@@ -49,6 +49,8 @@ Ik wilde al een tijdje voor mijn vorige projecten ```CSS scroll driven animation
 
 Omdat CSS scroll driven animations nog redelijk nieuw zijn en nog niet support wordt door de meerderheid van de browser heb ik gebruik gemaakt van feature detection zodat het ```PE``` is en dus als de browser het niet support dan word het niet getoond/uitgevoerd. Hieronder laat ik zien hoe eenvoudig het is om een progress bar toe te voegen aan de hand van scroll driven animations.
 
+### Scroll driven progress bar in CSS 📊 
+
 ```html 
 <div class="progress"></div>
 ```
@@ -90,3 +92,9 @@ Omdat CSS scroll driven animations nog redelijk nieuw zijn en nog niet support w
     }
 }
 ```
+
+### Winkelwagen prototype 🛒 
+
+
+
+
