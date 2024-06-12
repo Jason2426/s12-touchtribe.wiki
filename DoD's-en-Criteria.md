@@ -22,7 +22,7 @@ Meer :
 
 # **Criteria Portflow nog in te vullen voor :** 
 
-- [ ]  2.1.3 - Houdt in beginnende mate rekening met de belangen van de eindgebruiker bij het realiseren van een oplossing voor een opdrachtgever. (Mobile first, Progressive Enhancement en verschillende tests zoals pagespeed en of lighthouse)
+- [ ]  2.1.3 - Houdt in beginnende mate rekening met de belangen van de eindgebruiker bij het realiseren van een oplossing voor een opdrachtgever. (Mobile first, Polypane, Progressive Enhancement en verschillende tests zoals pagespeed en of lighthouse)
 
 - [ ] 2.3.3 - Documenteert op professionele wijze en houdt voortgang bij. (ReadMe en Wiki voor deze sprint) / Geen feedback voor nodig
 
