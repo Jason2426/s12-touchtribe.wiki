@@ -33,7 +33,8 @@ https://github.com/Jason2426/s12-touchtribe/assets/143999883/7ceb4cbc-b383-47b1-
 Wat er nog gedaan moet worden.
 
 - Animaties / scroll animaties toevoegen om de site interactief te maken.
-- Prototype product aan winkelmand toevoegen maken met daarna leuke animatie. 
+- Sizes aan producten koppelen in server.js
+- Prototype product aan winkelmand toevoegen maken.
 - Database producten logische structuur geven.
 - Commerce layer db inrichten en linken aan producten voor prijzen(tokens).
 - PageSpeed tests en verbeteringen.
@@ -94,7 +95,7 @@ Omdat CSS scroll driven animations nog redelijk nieuw zijn en nog niet support w
 ```
 
 ### Winkelwagen prototype 🛒 
-
+...
 ***
 
 # [Integreren C1 🌀]()
