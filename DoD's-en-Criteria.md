@@ -38,17 +38,14 @@ Meer :
 
 - [x] 2.5.1 - Volgt aangeboden internationale ontwikkelingen in het vakgebied. (We Love Webs / Pre CSS day)
 
-# Nog feedback op nodig al ingeleverd : 
+# Nog feedback op nodig : 
 
 - [ ] 2.1.2
 
-- [ ] 2.2.3 
-
 - [ ] 2.3.1
 
-- [ ] 2.4.1 
+- [ ] 2.4.1 / nog inleveren
 
-- [ ] 2.4.3
 
 
 
