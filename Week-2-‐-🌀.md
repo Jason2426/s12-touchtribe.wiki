@@ -95,6 +95,15 @@ Omdat CSS scroll driven animations nog redelijk nieuw zijn en nog niet support w
 
 ### Winkelwagen prototype 🛒 
 
+***
+
+# [Integreren C1 🌀]()
+
+Alvast de site live gezet via render.com om te testen met bijvoorbeeld PageSpeed en zodat ik het niet zou vergeten aan het eind. 
+
+[Live link - TouchTribe Webshop 🔗](https://s12-touchtribe.onrender.com/)
+
+*** 
 
 
 
