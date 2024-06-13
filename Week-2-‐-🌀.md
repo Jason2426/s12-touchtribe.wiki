@@ -105,6 +105,8 @@ Alvast de site live gezet via render.com om te testen met bijvoorbeeld PageSpeed
 
 # [Testen C1 - 🌀]()
 
+Koppelen sizes met producten.
+
 ## Usertesting : 
 
 
