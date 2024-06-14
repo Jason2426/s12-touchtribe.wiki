@@ -30,7 +30,7 @@ Meer :
 
 - [ ] 2.4.3 - Bedenkt en implementeert complexere frontend code en gebruikt daarbij API's en databases. (Feature detection? Client side scripting?) / feedback op nodig vraag Mokthar 
 
-- [ ] 2.5.3 - Kent eigen capaciteiten en beperkingen, vergelijkt dit met het vermogen van anderen en maakt dit bespreekbaar. (Zelf reflectie schrijven voor deze sprint, eventueel elke week) / Geen feedback voor nodig 
+- [x] 2.5.3 - Kent eigen capaciteiten en beperkingen, vergelijkt dit met het vermogen van anderen en maakt dit bespreekbaar. (Zelf reflectie schrijven voor deze sprint, eventueel elke week) / Geen feedback voor nodig 
 
 - [x] 2.2.3 - Identificeert diversiteit binnen teams en handelt respectvol naar anderen. (Invullen teamcanvas SWOT analyse)
 
