@@ -105,9 +105,7 @@ Alvast de site live gezet via render.com om te testen met bijvoorbeeld PageSpeed
 
 # [Testen C1 - 🌀]()
 
-Koppelen sizes met producten.
-
-## Usertesting : 
+Omdat ik nog niet de juiste data uit de api heb kunnen halen en koppelen ben ik dit gaan proberen 
 
 
 
