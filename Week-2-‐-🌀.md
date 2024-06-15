@@ -151,7 +151,9 @@ Lighthouse & PageSpeed test.
 
 ### Performance verbeteren 🚀 
 
-```
+Images aanbieden in verschillende formats tegelijkertijd ook een goed voorbeeld van ```progressive enhancement```
+
+```html
                     <picture>
                         <source srcset="/assets/IMG_test.webp" type="image/webp">
                         <source srcset="/assets/IMG_test.avif" type="image/avif">
