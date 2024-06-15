@@ -197,7 +197,7 @@ Kleur veranderd van de product beschrijving zodat de contrast ratio goed genoeg 
         }
 ```
 
-Door deze paar veranderingen heb ik de toegankelijkheid volgens de test van 76 naar een score van 100 gebracht.
+Door deze paar veranderingen heb ik de toegankelijkheid volgens de test van 76 naar een score van 100 gebracht. Voor de performance verschillen de scores per keer dat ik dit test maar hier zal ik de volgende week nog voor kijken of ik dit kan verbeteren.
 
 
 <img width="600" alt="Screenshot 2024-06-16 at 00 38 15" src="https://github.com/Jason2426/s12-touchtribe/assets/143999883/47fcd8be-ac47-4c61-88bc-163eb9fbd27a">
