@@ -205,7 +205,7 @@ Door deze paar veranderingen heb ik de toegankelijkheid volgens de test van 76 n
 
 ***
 
-# [S12-W3-2024 ⏩](https://github.com/Jason2426/s12-touchtribe/wiki/Week-3-%E2%80%90-%F0%9F%8C%80)]()
+# [S12-W3-2024 ⏩](https://github.com/Jason2426/s12-touchtribe/wiki/Week-3-%E2%80%90-%F0%9F%8C%80)]
 
 
 
