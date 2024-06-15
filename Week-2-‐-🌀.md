@@ -103,9 +103,43 @@ Alvast de site live gezet via render.com om te testen met bijvoorbeeld PageSpeed
 
 *** 
 
-# [Testen C1 - 🌀]()
+# [Bouwen C3 - 🌀]()
 
-Omdat ik nog niet de juiste data uit de api heb kunnen halen en koppelen ben ik dit gaan proberen 
+Omdat ik nog niet de juiste data uit de api heb kunnen halen en koppelen ben ik dit gaan proberen. Uiteindeljk heeft Boudewijn (Developer van TouchTribe) ons geholpen op aanvraag om de juist productinformatie op te halen. Bekijk hieronder de server code ervoor.
 
+```js 
+// Fetch the configurable products from Contentful
+const configurableProductsResponse = await fetchJson(apiURL);
+const configurableProducts = configurableProductsResponse.items; // Extract the items array from the response
 
+// Fetch the simple products from Contentful
+const simpleProductsResponse = await fetchJson(apiProductURL);
+const simpleProducts = simpleProductsResponse.items; // Extract the items array from the response
+
+/* Routes */
+
+app.get('/', function(request, response){
+    // Combine configurable products with their corresponding simple products
+      const combinedProduct = configurableProducts.map((config) => {
+    
+        // Find the corresponding simple product
+        const simple = simpleProducts.find(
+          (simple) => simple.sys.id == config.fields.products[0].sys.id
+        );
+    
+        // Return an object combining information from both products
+        return {
+          id: config.sys.id,
+          name: config.fields.title,
+          image: simple.fields.primaryImage.sys,
+          size: simple.fields.size,
+          description: simple.fields.description,
+        };
+      });
+      console.log(combinedProduct);
+      response.render("index", {
+        products: combinedProduct, // Pass combinedProduct as 'products' to the EJS template
+      });
+    });
+```
 
