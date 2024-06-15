@@ -151,7 +151,7 @@ Na de Lighthouse & PageSpeed uitgevoerd te hebben ben ik verschillende dingen ga
 
 ### Performance verbeteren 🚀 
 
-Images aanbieden in verschillende formats tegelijkertijd ook een goed voorbeeld van ```progressive enhancement```
+Images aanbieden in verschillende formats tegelijkertijd ook een goed voorbeeld van ```progressive enhancement```.
 
 ```html
                     <picture>
