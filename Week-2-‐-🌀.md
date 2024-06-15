@@ -186,6 +186,17 @@ Aria labels en roles toegevoegd aan de  buttons en daarnaast ook id veranderd na
                         </button>
 ```
 
+Kleur veranderd van de product beschrijving zodat de contrast ratio goed genoeg is.
+
+```css
+.product-description > p {
+            font-weight: lighter;
+            font-size: 1.3em;
+            color: #4e4e4e;
+            margin: 1em 0;
+        }
+```
+
 
 
 
