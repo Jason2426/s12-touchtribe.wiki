@@ -6,5 +6,5 @@
 
 # [DoD's en Criteria 📝](https://github.com/Jason2426/s12-touchtribe/wiki/DoD's-en-Criteria)
 
-# [Bronnen 🔗]()
+# [Bronnen 🔗](https://github.com/Jason2426/s12-touchtribe/wiki/Bronnen-%F0%9F%94%97)
 
