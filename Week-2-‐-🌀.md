@@ -197,6 +197,8 @@ Kleur veranderd van de product beschrijving zodat de contrast ratio goed genoeg 
         }
 ```
 
+Door deze paar veranderingen heb ik de toegankelijkheid volgends de test van 76 naar een score van 100 gebracht.
+
 
 
 
