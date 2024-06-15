@@ -33,11 +33,11 @@ https://github.com/Jason2426/s12-touchtribe/assets/143999883/7ceb4cbc-b383-47b1-
 Wat er nog gedaan moet worden.
 
 - Animaties / scroll animaties toevoegen om de site interactief te maken.
-- Sizes aan producten koppelen in server.js
+- Correcte data ophalen in ServerJS.
+- Lighthouse & PageSpeed tests en verbeteringen.
 - Prototype product aan winkelmand toevoegen maken.
-- Database producten logische structuur geven.
-- Commerce layer db inrichten en linken aan producten voor prijzen(tokens).
-- PageSpeed tests en verbeteringen.
+- Commerce layer db inrichten en linken aan producten voor prijzen (tokens).
+- Prijzen koppelen aan betreffende producten.
 
 ### CSS Scroll driven progress bar 
 Ik wilde al een tijdje voor mijn vorige projecten ```CSS scroll driven animations``` uitproberen en onder de knie krijgen maar daar heb ik helaas de tijd niet voor kunnen vinden. Na **Pre-CSS day** heb ik een nog duidelijker beeld gekregen over scroll driven animations. Ik wil voor dit project een aantal van dit soort animaties toevoegen om de site levendiger en meer interactief te maken, dus ik ben begonnen met een scroll driven progress bar. 
