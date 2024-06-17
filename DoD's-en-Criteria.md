@@ -23,9 +23,9 @@ Meer :
 
 - [ ] 2.3.3 - Documenteert op professionele wijze en houdt voortgang bij. (ReadMe en Wiki voor deze sprint) / Geen feedback voor nodig
 
-- [ ] 2.4.1 - Analyseert een vraag, signaleert knelpunten en volgt de aangeboden oplossingsrichting. / Ook feedback op nodig
+- [] 2.4.3 - Bedenkt en implementeert complexere frontend code en gebruikt daarbij API's en databases. (Feature detection? Client side scripting?) / feedback op nodig vraag Mokthar 
 
-- [ ] 2.4.3 - Bedenkt en implementeert complexere frontend code en gebruikt daarbij API's en databases. (Feature detection? Client side scripting?) / feedback op nodig vraag Mokthar 
+- [x] 2.4.1 - Analyseert een vraag, signaleert knelpunten en volgt de aangeboden oplossingsrichting. / Ook feedback op nodig
 
 - [x]  2.1.3 - Houdt in beginnende mate rekening met de belangen van de eindgebruiker bij het realiseren van een oplossing voor een opdrachtgever. (Mobile first, Polypane, Progressive Enhancement en verschillende tests zoals pagespeed en of lighthouse) Userstesting en resultaten
 
@@ -38,14 +38,6 @@ Meer :
 - [x] 2.5.1 - Volgt aangeboden internationale ontwikkelingen in het vakgebied. (We Love Webs / Pre CSS day)
 
 # Nog feedback op nodig : 
-
-- [ ] 2.1.3 / nog inleveren
-
-- [ ] 2.4.1 / nog inleveren
-
-- [x] 2.1.2
-
-- [x] 2.3.1
 
 
 
