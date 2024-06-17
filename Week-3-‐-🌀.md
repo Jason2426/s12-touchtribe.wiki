@@ -34,7 +34,7 @@ https://github.com/Jason2426/s12-touchtribe/assets/143999883/73cdcfd7-50e7-4056-
 
 ### Custom Properties 🛃 
 
-Extra CSS variables aangemaakt voor verschillende spacings en ook voor kleuren. 
+Extra CSS variables aangemaakt voor verschillende spacings en ook voor kleuren. Ik merkte dat ik op meerdere plekken deze waardes gebruikte maintainability. 
 
 ```css
 :root {
@@ -58,3 +58,4 @@ main {
 
 ### Onnodige CSS verwijderd 🗑️ 
 
+Onnodige comments, keyframe animations en meer verwijderd om de performance te verbeteren. 
