@@ -32,5 +32,29 @@ https://github.com/Jason2426/s12-touchtribe/assets/143999883/73cdcfd7-50e7-4056-
 
 # [Bouwen 🌀 - CSS refactor]()
 
-//
+### Custom Properties 🛃 
+
+Extra CSS variables aangemaakt voor verschillende spacings en ook voor kleuren. 
+
+```css
+:root {
+    --main-bg-color : #121212;
+    --accent-color-purple: #8F62EC;
+    --accent-color-green: #01DECA;
+    --white : #fff;
+
+}
+
+body {
+    background-color: var(--main-bg-color);
+}
+
+main {
+    --default-spacing : 1em;
+    --large-spacing : 2.5em;
+    margin-top: 5em;
+}
+```
+
+### Onnodige CSS verwijderd 🗑️ 
 
