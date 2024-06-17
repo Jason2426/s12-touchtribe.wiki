@@ -4,7 +4,7 @@
 
 [Briefing](https://docs.google.com/document/d/1MPLBwydibZKWXMIPwCN840DBly0bbCNDpk_cQ-45Usg/edit)
 
-Op 4 Juni zijn we langs gegaan bij TouchTribe in Amsterdam, we hebben een gesprek gehad met Linda en Ezra over het project en hebben nogmaals de requirements besproken die al in de briefing stonden om alles duidelijker te maken. Daarnaast heeft Ezra uitgelegd hoe Contentful en Commerce werken en hoe wij dit zouden kunnen toepassen. We hebben als groep ook doorgevraagd naar onduidelijkheden bijvoorbeeld hoe Commerce en Contentful samen gebruikt kan worden en of ze nog wensen hadden voor bepaalde animaties. 
+Op 4 Juni zijn we langs gegaan bij TouchTribe in Amsterdam, we hebben een gesprek gehad met Linda, Ezra en Boudewijn over het project en hebben nogmaals de requirements besproken die al in de briefing stonden om alles duidelijker te maken. Daarnaast heeft Ezra uitgelegd hoe Contentful en Commerce werken en hoe wij dit zouden kunnen toepassen. We hebben als groep ook doorgevraagd naar onduidelijkheden bijvoorbeeld hoe Commerce en Contentful samen gebruikt kan worden en of ze nog wensen hadden voor bepaalde animaties. 
 
 [Debriefing](https://docs.google.com/document/d/1MPLBwydibZKWXMIPwCN840DBly0bbCNDpk_cQ-45Usg/edit)
 
@@ -27,7 +27,7 @@ De opdrachtgevers hadden al een design voor desktop gemaakt die je in onderstaan
 
 # [Analyseren - C2 🌀 ]()
 
-We hebben als groepje onderzocht hoe we de API data konden ophalen. Allereerst hebben we de [Rest Api Data Documentatie](https://www.contentful.com/developers/docs/references/content-delivery-api/#/introduction/authentication) van contentful samen doorgenomen en daarna een [API Key](https://www.contentful.com/developers/docs/references/authentication/#the-content-management-api) aangemaakt om bij de JSON data te kunnen komen. Na ook manieren gelezen te hebben voor het filteren zijn we bij deze link gekomen waar de items in staan : [Link met items in JSON](https://cdn.contentful.com/spaces/x2maf5pkzgmb/entries/?access_token=VcJDwIe2eizDEjIwdVdDsF7tcQZ-0_uIrcP4BiDULsg&content_type=product&select=fields)
+We hebben als groepje onderzocht hoe we de API data konden ophalen. Allereerst hebben we de [Rest Api Data Documentatie](https://www.contentful.com/developers/docs/references/content-delivery-api/#/introduction/authentication) van Contentful samen doorgenomen en daarna een [API Key](https://www.contentful.com/developers/docs/references/authentication/#the-content-management-api) aangemaakt om bij de JSON data te kunnen komen. Na ook manieren gelezen te hebben voor het filteren zijn we bij deze link gekomen waar de items in staan : [Link met items in JSON](https://cdn.contentful.com/spaces/x2maf5pkzgmb/entries/?access_token=VcJDwIe2eizDEjIwdVdDsF7tcQZ-0_uIrcP4BiDULsg&content_type=product&select=fields)
 
 Ook hebben we gezamenlijk een item toegevoegd in de Database om dit te testen want er misten nog een aantal producten die we volgends de opdrachtgevers er zelf in moesten zetten en dit was gelukt. Dit hebben we gedaan in de CMS van Contentful. 
 
