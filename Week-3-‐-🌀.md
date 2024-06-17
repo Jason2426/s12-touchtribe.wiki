@@ -1,6 +1,6 @@
-# [Bouwen - Language preference functie - 🌀]()
+# [Bouwen 🌀 - Language preference functie]()
 
-Omdat ik nog geen _client side JS_ had geschreven heb ik zelf even een kleine functie bedacht waar een stukje tekst veranderd op basis van de browsers taal voorkeur ook natuurlijk gebouwd aan de hand van PE. Ik heb voor deze functie gebruik gemaakt van de **[navigator.language](https://developer.mozilla.org/en-US/docs/Web/API/Navigator/language)** property in JS. Bekijk hieronder de code voor de mini functie. 
+Omdat ik nog geen _client side JS_ had geschreven heb ik zelf even een kleine functie bedacht waar een stukje tekst veranderd op basis van de browsers taal voorkeur ook natuurlijk gebouwd aan de hand van PE. Ik heb voor deze functie gebruik gemaakt van de **[navigator.language](https://developer.mozilla.org/en-US/docs/Web/API/Navigator/language)** property in JS. Bekijk hieronder de code voor de functie. 
 
 ```html
  <label id="see-more-products" data-en="See more products" data-nl="Bekijk meer producten" data-es="Ver más productos" data-fr="Voir plus de produits">Bekijk meer producten</label>
@@ -14,6 +14,7 @@ let translatedText = seeMoreProductsLabel.getAttribute(`data-${userPreferredLang
 
 document.addEventListener("DOMContentLoaded", function() {
 
+    //Test/Dubbelcheck taalvoorkeur
     console.log(userPreferredLanguage);
     
     // Standaard naar NL als de taal niet wordt ondersteund
