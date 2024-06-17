@@ -14,15 +14,12 @@ let translatedText = seeMoreProductsLabel.getAttribute(`data-${userPreferredLang
 
 document.addEventListener("DOMContentLoaded", function() {
 
-    //Test/Dubbelcheck taalvoorkeur
     console.log(userPreferredLanguage);
     
-    // Standaard naar NL als de taal niet wordt ondersteund
-    if (!translatedText) {
-        translatedText = seeMoreProductsLabel.getAttribute('data-nl');
+      // Werk de tekstinhoud bij als er een vertaling is
+      if (translatedText) {
+        seeMoreProductsLabel.textContent = translatedText;
     }
-
-    seeMoreProductsLabel.textContent = translatedText;
 });
 ```
 
