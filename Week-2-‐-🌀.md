@@ -35,9 +35,6 @@ Wat er nog gedaan moet worden.
 - Animaties / scroll animaties toevoegen om de site interactief te maken.
 - Correcte data ophalen in ServerJS.
 - Lighthouse & PageSpeed tests en verbeteringen.
-- Prototype product aan winkelmand toevoegen maken.
-- Commerce layer db inrichten en linken aan producten voor prijzen (tokens).
-- Prijzen koppelen aan betreffende producten.
 
 ### CSS Scroll driven progress bar 
 Ik wilde al een tijdje voor mijn vorige projecten ```CSS scroll driven animations``` uitproberen en onder de knie krijgen maar daar heb ik helaas de tijd niet voor kunnen vinden. Na **Pre-CSS day** heb ik een nog duidelijker beeld gekregen over scroll driven animations. Ik wil voor dit project een aantal van dit soort animaties toevoegen om de site levendiger en meer interactief te maken, dus ik ben begonnen met een scroll driven progress bar. 
