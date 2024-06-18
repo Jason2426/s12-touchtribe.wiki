@@ -59,3 +59,61 @@ main {
 ### Onnodige CSS verwijderd 🗑️ 
 
 Onnodige comments, keyframe animations en meer verwijderd om de performance te verbeteren. [Removed unnecessary CSS - Commit](https://github.com/Jason2426/s12-touchtribe/commit/4b2918ba79a56b6f3f4cdfa829d935973f04ed5e)
+
+# [Bouwen 🌀 - Prefers reduced motion]()
+
+Ik heb twee animaties gebouwd die nog geoptimaliseerd konden worden op basis van de gebruiker zijn voorkeur voor 'Reduce motion'. Dus hier heb ik een oplossing voor bedacht aan de hand van ```progressive enhancement```. Het eerste voorbeeld is een scroll driven progress bar gemaakt met CSS scroll driven animations en in het tweede voorbeeld is het een attentie vragende call to action wat misschien vervelend kan zijn voor mensen die graag geen motion/animaties zien of dit eventueel erg afleidend vinden.  
+
+> Voorbeeld 1
+```css
+@media (prefers-reduced-motion: no-preference) {
+    
+    @supports(animation-timeline: scroll()){
+
+        .progress {
+            animation:
+            scaleProgress auto linear,
+            colorChange auto linear;
+            animation-timeline: scroll(root);
+            position: fixed;
+            left: 0; bottom: 0;
+            width: 100%; height: .5em;
+            background: var(--accent-color-purple);
+            transform-origin: 0 50%;
+        }
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    
+    .progress{
+        display: none;
+    }
+}
+```
+
+> Voorbeeld 2 
+```css
+    @media (prefers-reduced-motion: no-preference) {
+
+        .moreProductsBtn {
+            border: 1px solid var(--accent-color-green);
+            padding: 1.5em;
+            animation: jump 2s infinite;
+        }
+    }
+
+
+    @media (prefers-reduced-motion: reduce){
+
+        .moreProductsBtn {
+            border: 1px solid var(--accent-color-green);
+            padding: 1.5em;
+        }
+
+    }
+```
+***
+
+# [end?]()
+
