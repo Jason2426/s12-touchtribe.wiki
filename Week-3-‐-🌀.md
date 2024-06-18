@@ -58,4 +58,4 @@ main {
 
 ### Onnodige CSS verwijderd 🗑️ 
 
-Onnodige comments, keyframe animations en meer verwijderd om de performance te verbeteren. [Removed unnecassary CSS - Commit](https://github.com/Jason2426/s12-touchtribe/commit/4b2918ba79a56b6f3f4cdfa829d935973f04ed5e)
+Onnodige comments, keyframe animations en meer verwijderd om de performance te verbeteren. [Removed unnecessary CSS - Commit](https://github.com/Jason2426/s12-touchtribe/commit/4b2918ba79a56b6f3f4cdfa829d935973f04ed5e)
