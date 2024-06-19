@@ -115,5 +115,14 @@ Ik heb twee animaties gebouwd die nog geoptimaliseerd konden worden op basis van
 ```
 ***
 
-# [end?]()
+# [Ontwerpen 🌀 - Bijpassende footer voor webshop]()
+
+[Analyseren 🌀]() : Na het bouwen van de basis van de website kwam ik erachter dat er iets miste in het design wat we gekregen hadden en dat was een footer. Ik heb hiervoor even kort nagedacht en snel een oplossing voor ontworpen en gerealiseerd. In de footer probeer ik de werknemers te motiveren en te laten weten dat TouchTribe eventueel open staat voor product verzoeken die werknemers graag op de webshop zouden willen zien. Bekijk in de foto hieronder de uitwerking in Figma.
+
+<img width="550" src="https://github.com/Jason2426/s12-touchtribe/assets/143999883/985df9b9-19b0-4782-b154-80d6a6540e43">
+
+*** 
+
+# [Bouwen 🌀 - Footer voor webshop]()
+
 
