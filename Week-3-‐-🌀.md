@@ -121,8 +121,6 @@ Ik heb twee animaties gebouwd die nog geoptimaliseerd konden worden op basis van
 
 <img width="550" src="https://github.com/Jason2426/s12-touchtribe/assets/143999883/985df9b9-19b0-4782-b154-80d6a6540e43">
 
-*** 
-
 # [Bouwen 🌀 - Footer voor webshop]()
 
 Bekijk hier de commits voor het bouwen van de footer : [Commits - bouwen footer](https://github.com/Jason2426/s12-touchtribe/commits/main/?since=2024-06-19&until=2024-06-20)
