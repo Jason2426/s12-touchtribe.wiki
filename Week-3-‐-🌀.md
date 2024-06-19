@@ -127,6 +127,10 @@ Bekijk hier de commits voor het bouwen van de footer : [Commits - bouwen footer]
 
 *** 
 
+# [Sprint Review met Opdrachtgevers]
+??? almost done 
+***
+
 # [Reflection & Review](https://github.com/Jason2426/s12-touchtribe/wiki/Reflection-&-Review)
 
 
