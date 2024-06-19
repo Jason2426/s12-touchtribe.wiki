@@ -34,8 +34,10 @@ Ik had me tijdens deze sprint bijvoorbeeld meer op andere gebieden kunnen focuss
 
 ### [Sprint 11]()
 
-Sprint 11 was voor mij de leukste en meest leerzame sprint van de drie, ik heb mogen samenwerken met de beste studenten van de klas naar mijn mening en heb veel van ze kunnen leren. Ik heb veel ontwerpen gedaan en we hebben gezamenlijk een goed eindresultaat kunnen bereiken door goede communicatie, gestructureerd te werken, door elkaar te motiveren en te helpen ten alle tijden. 
+Sprint 11 was voor mij de leukste en meest leerzame sprint van de drie, ik heb mogen samenwerken met de beste studenten van de klas naar mijn mening en heb veel van ze kunnen leren. Ik heb veel het ontwerpen gedaan maar ook functies gemaakt en we hebben gezamenlijk een goed eindresultaat kunnen bereiken door goede communicatie, gestructureerd te werken, door elkaar te motiveren en te helpen. 
 
-Ik had graag iets meer javascript functies willen maken omdat ik dit nog vrij weinig heb gedaan maar hier ben ik uiteindelijk niet aan toe gekomen ivm de taakverdeling om ons gewilde eindresultaat te bereiken.
+Ik had graag iets meer javascript functies willen maken omdat ik dit nog vrij weinig heb gedaan maar hier ben ik uiteindelijk niet aan toe gekomen ivm de taakverdeling om ons gewilde eindresultaat te bereiken wat ik niet erg vind. 
 
 ### [Sprint 12]()
+
+hh
