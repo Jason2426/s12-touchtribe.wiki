@@ -127,7 +127,7 @@ Bekijk hier de commits voor het bouwen van de footer : [Commits - bouwen footer]
 
 *** 
 
-# [Sprint Review met Opdrachtgevers]
+# [Sprint Review met Opdrachtgevers]()
 ??? almost done 
 ***
 
