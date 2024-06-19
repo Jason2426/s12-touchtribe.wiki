@@ -126,3 +126,7 @@ Ik heb twee animaties gebouwd die nog geoptimaliseerd konden worden op basis van
 # [Bouwen 🌀 - Footer voor webshop]()
 
 Bekijk hier de commits voor het bouwen van de footer : [Commits - bouwen footer](https://github.com/Jason2426/s12-touchtribe/commits/main/?since=2024-06-19&until=2024-06-20)
+
+*** 
+
+[end?]()
