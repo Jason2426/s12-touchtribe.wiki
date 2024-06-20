@@ -129,6 +129,9 @@ Bekijk hier de commits voor het bouwen van de footer : [Commits - bouwen footer]
 
 # [Sprint Review met Opdrachtgevers]()
 we nearing da end fuckah
+
+20 Juni. 
+
 ***
 
 # [Reflection & Review](https://github.com/Jason2426/s12-touchtribe/wiki/Reflection-&-Review)
