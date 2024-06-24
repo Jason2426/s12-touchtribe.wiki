@@ -40,23 +40,40 @@ Meer :
 # Voorbereiden assessment 
 
 Van welke frontend techniek word je het meest enthousiast?
+
 Met welke techniek heb je nog moeite?
+
 Hoe ga je zorgen dat je JS meer onder de knie gaat krijgen?
+
 Aan welke feedback van een opdrachtgever heb je het meest gehad?
+
 Welke feedback heb je tijdens een project aan een teamlid willen geven, maar niet gedaan?
+
 Welke manier van documenteren werkt voor jou het lekkerst?
+
 Waaraan merk je dat je iteratief werkt?
+
 Hoe is het bevallen dat je in Semester 2 dezelfde opdrachtgever hield/een andere opdrachtgever koos?
+
 Beschrijf eens hoe je getest hebt met iemand die jouw project helemaal niet kende.
 Hoe heb je al eens iemand geholpen door middel van schetsen?
+
 Als een opdrachtgever zegt dat “mobiel niet nodig is”, of “toegankelijkheid niet hoeft”, wat doe je dan?
+
 Hoe neem je Progressive Enhancement mee in je ontwerpen?
+
 Waar begin je als je een ontwerp van een opdrachtgever aangeleverd krijgt?
+
 Bij server-side code en APIs; tot hoever gaat jouw verantwoordelijkheid als frontend developer?
+
 Hoe leuk vond je het werken met dynamische data, ten opzichte van statische data in semester 1?
+
 Stel dat je een complex ontwerp van een opdrachtgever krijgt, hoe bepaal je dan wat de core functionaliteit(en) is/zijn?
+
 Voor wat voor soort bugs kan een teamlid jou 's nachts wakker maken?
+
 Welke gebruikerstest vond je het leukst om te doen?
+
 Waar zit jouw kracht, en wat is jouw grootste valkuil?
 
 
