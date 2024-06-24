@@ -1,7 +1,7 @@
 # **Criteria**
 
 Deze opdracht is done als:
-- [ ] Je hebt gewerkt volgens de verschillende fases van de development-lifecycle en je hebt je werk gedocumenteerd in de Readme en Wiki
+- [x] Je hebt gewerkt volgens de verschillende fases van de development-lifecycle en je hebt je werk gedocumenteerd in de Readme en Wiki
 - [x] Je toont aan dat je in de analysefase verschillende methoden en technieken hebt ingezet om te inventariseren wat er moet gebeuren
 - [x] Je toont aan dat je in de ontwerpfase verschillende methoden en technieken hebt ingezet die ervoor zorgen dat je precies weet wat je moet bouwen
 - [x] Je toont aan dat je in de bouwfase verschillende methoden en technieken hebt ingezet om het ontwerp te realiseren
@@ -11,7 +11,7 @@ Deze opdracht is done als:
 
 Meer : 
 
-- [ ] Bouw alles aan de hand van Progressive Enhancement 
+- [x] Bouw alles aan de hand van Progressive Enhancement 
 - [x] De website is op meerdere manieren getest (Pagespeed, Lighthouse en W3C)
 - [x] De webshop is levendig gemaakt door animaties.
 
