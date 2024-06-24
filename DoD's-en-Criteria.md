@@ -21,9 +21,9 @@ Meer :
 
 # **Criteria Portflow nog in te vullen voor :** 
 
-- [ ] 2.3.3 - Documenteert op professionele wijze en houdt voortgang bij. (ReadMe en Wiki voor deze sprint) / Geen feedback voor nodig
+- [x] 2.3.3 - Documenteert op professionele wijze en houdt voortgang bij. (ReadMe en Wiki voor deze sprint) / Geen feedback voor nodig
 
-- [ ] 2.4.3 - Bedenkt en implementeert complexere frontend code en gebruikt daarbij API's en databases. (Feature detection? Client side scripting?) / feedback op nodig vraag Mokthar 
+- [x] 2.4.3 - Bedenkt en implementeert complexere frontend code en gebruikt daarbij API's en databases. (Feature detection? Client side scripting?) / feedback op nodig vraag Mokthar 
 
 - [x] 2.4.1 - Analyseert een vraag, signaleert knelpunten en volgt de aangeboden oplossingsrichting. / Ook feedback op nodig
 
