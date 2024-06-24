@@ -70,8 +70,6 @@ Hoe leuk vond je het werken met dynamische data, ten opzichte van statische data
 
 Stel dat je een complex ontwerp van een opdrachtgever krijgt, hoe bepaal je dan wat de core functionaliteit(en) is/zijn?
 
-Voor wat voor soort bugs kan een teamlid jou 's nachts wakker maken?
-
 Welke gebruikerstest vond je het leukst om te doen?
 
 Waar zit jouw kracht, en wat is jouw grootste valkuil?
