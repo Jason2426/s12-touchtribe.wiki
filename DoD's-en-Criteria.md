@@ -111,7 +111,7 @@ Ik heb vaak al snel door wat opdrachtgevers willen en kan hierin de juiste keuze
 
 Design, nieuwe / eigen ideeen uitwerken in Figma tot een functioneel goed design. Responsive design bouwen aan de hand van PE voor verschillende functionaliteiten dus ik houdt goed rekening met eindgebruikers en tegelijkertijd met de belangen van de opdrachtgevers.
 
-Valkuilen : Af en toe lage motivatie wat resulteert in minder uren voor opleiding. 
+Valkuilen : Af en toe lage motivatie wat resulteert in minder uren voor opleiding. Als ik ergens zelf niet snel uitkom, stel ik het vragen aan docenten of medestudenten uit omdat ik eigenwijs ben en graag alles zelf wil oplossen. 
 
 
 
